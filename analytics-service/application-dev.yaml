@@ -1,6 +1,2 @@
 server:
   port: 8083
-  
-activity:
-  service:
-    url: http://localhost:8082
